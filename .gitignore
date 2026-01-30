@@ -1,0 +1,20 @@
+# --- Visual Studio 2017+ 관련 ---
+.vs/
+*.vcxproj.user
+
+# --- 빌드 결과물 (용량이 크고 매번 바뀜) ---
+Debug/
+Release/
+x64/
+
+# --- 업그레이드/백업 잔여물 ---
+Backup/
+UpgradeLog.htm
+_UpgradeReport_Files/
+
+# --- 구버전(VC6) 임시 파일 ---
+*.aps
+*.ncb
+*.opt
+*.plg
+*.clw
